@@ -1,4 +1,4 @@
-"""Rank every CS2 weapon case by average loss per opening. Just run this file."""
+"""btw to rank every CS2 weapon case by average loss per opening run this file."""
 import json
 import urllib.request
 from pathlib import Path
@@ -15,14 +15,14 @@ SOURCES = {
     "skins.json": GITHUB + "skins.json",
     "prices.json": "https://api.skinport.com/v1/items?app_id=730&currency=USD",
 }
-KEY = 2.49       # USD
-FEE = 0.08       # Skinport seller fee; Steam takes about 0.15
+KEY = 2.49       # this is usd
+FEE = 0.08       # Skinport seller fee; Steam take about 0.15
 STATTRAK = 0.10
 PLAYERS, OPENS = 10_000, 100
 ODDS = {"rarity_rare_weapon": 0.7992, "rarity_mythical_weapon": 0.1598,
         "rarity_legendary_weapon": 0.0320, "rarity_ancient_weapon": 0.0064}
 RARE_ODDS = 0.0026  # knife or gloves
-# community estimates, Valve does not publish these
+# community estimates, Valve dont publish these
 ROLL = [(0, .07, .03), (.07, .15, .24), (.15, .38, .33), (.38, .45, .24), (.45, 1, .16)]
 PHASE_WEIGHT = {"Ruby": 0.1, "Sapphire": 0.1, "Emerald": 0.1, "Black Pearl": 0.05}
 WEARS = [("Factory New", 0, .07), ("Minimal Wear", .07, .15), ("Field-Tested", .15, .38),
