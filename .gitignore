@@ -1,0 +1,5 @@
+# downloaded data, large and not ours to republish
+data/
+__pycache__/
+.venv/
+.idea/
