@@ -23,4 +23,10 @@ It prints the ranking, with the share of 10,000 simulated players who are ahead 
 
 ## Limitations
 
-Wear and rare knife variant odds are community estimates. Prices are lowest asking prices, not completed sales, and every item is assumed to sell.
+The odds for each rarity tier, including the 0.26% knife and glove tier, are Valve's published numbers. Valve doesn't publish the rest, so these are estimates:
+
+- how likely each wear is (community figures);
+- how likely each Doppler variant is, such as Ruby, Sapphire and Black Pearl;
+- that every item within a tier is equally likely.
+
+Prices are lowest asking prices, not completed sales, and every item is assumed to sell.
